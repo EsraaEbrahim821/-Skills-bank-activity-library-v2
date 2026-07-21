@@ -1,0 +1,37 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="thumbTitle">
+  <title id="thumbTitle">Abstract representation of four simultaneous customer chat threads</title>
+  <rect width="800" height="450" fill="#E9F1FC"/>
+
+  <g>
+    <!-- Row 1 -->
+    <rect x="56" y="58" width="10" height="10" rx="2" fill="#F26A44"/>
+    <rect x="84" y="56" width="270" height="13" rx="6.5" fill="#080828"/>
+    <rect x="84" y="78" width="380" height="9" rx="4.5" fill="#080828" opacity="0.26"/>
+    <rect x="640" y="58" width="96" height="24" rx="12" fill="none" stroke="#080828" stroke-opacity="0.16"/>
+
+    <!-- Row 2 -->
+    <rect x="56" y="136" width="10" height="10" rx="2" fill="#FFBC3A"/>
+    <rect x="84" y="134" width="210" height="13" rx="6.5" fill="#080828"/>
+    <rect x="84" y="156" width="440" height="9" rx="4.5" fill="#080828" opacity="0.26"/>
+    <rect x="640" y="136" width="96" height="24" rx="12" fill="none" stroke="#080828" stroke-opacity="0.16"/>
+
+    <!-- Row 3 (active / focused row) -->
+    <rect x="32" y="200" width="736" height="66" rx="10" fill="#FFFFFF" stroke="#4D88E8" stroke-width="2"/>
+    <rect x="56" y="216" width="10" height="10" rx="2" fill="#40BDA9"/>
+    <rect x="84" y="214" width="250" height="13" rx="6.5" fill="#080828"/>
+    <rect x="84" y="236" width="390" height="9" rx="4.5" fill="#080828" opacity="0.3"/>
+    <rect x="640" y="216" width="96" height="24" rx="12" fill="#4D88E8"/>
+
+    <!-- Row 4 -->
+    <rect x="56" y="300" width="10" height="10" rx="2" fill="#40BDA9"/>
+    <rect x="84" y="298" width="310" height="13" rx="6.5" fill="#080828"/>
+    <rect x="84" y="320" width="320" height="9" rx="4.5" fill="#080828" opacity="0.26"/>
+    <rect x="640" y="300" width="96" height="24" rx="12" fill="none" stroke="#080828" stroke-opacity="0.16"/>
+  </g>
+
+  <line x1="32" y1="118" x2="768" y2="118" stroke="#080828" stroke-opacity="0.07"/>
+  <line x1="32" y1="360" x2="768" y2="360" stroke="#080828" stroke-opacity="0.07"/>
+
+  <rect x="32" y="388" width="180" height="9" rx="4.5" fill="#080828" opacity="0.16"/>
+  <rect x="588" y="388" width="180" height="9" rx="4.5" fill="#080828" opacity="0.16"/>
+</svg>
